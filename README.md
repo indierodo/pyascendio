@@ -11,10 +11,6 @@ Unofficial Python client for Gen2 Ascend.io API.
 - Python `>=3.11`
 - `requests>=2.31.0`
 
-## Documentation
-
-See reference.html
-
 ## Installation
 
 Install dependencies for local development:
@@ -29,6 +25,12 @@ Then import:
 from pyascendio import AscendioClient
 ```
 
+
+## Usage
+
+This is a very lightweight wrapper. For usage, see [Ascend.io's official documentation](https://developer.ascend.io/docs/python-sdk-client-ref).
+
+
 ## Authentication
 
 `AscendioClient` expects:
@@ -37,7 +39,7 @@ from pyascendio import AscendioClient
 - `access_key`: API access key
 - `secret_key`: API secret key
 
-The client exchanges keys for bearer tokens using `/authn/tokenExchange` and refreshes when expired.
+The client exchanges keys for bearer tokens and refreshes when expired.
 
 ## Quick Start
 
