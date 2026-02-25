@@ -20,12 +20,10 @@ See reference.html
 Install dependencies for local development:
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -e ".[dev]"
+pip install git+https://github.com/indierodo/pyascendio.git
 ```
 
-Install as a package and import:
+Then import:
 
 ```python
 from pyascendio import AscendioClient
